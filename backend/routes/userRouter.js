@@ -1,0 +1,18 @@
+/** @format */
+
+// backend/routes/userRouter.js
+const express = require("express");
+const router = express.Router();
+const protect = require("../middleware/auth");
+const {
+	getUserProfile,
+	updateUserProfile,
+} = require("../controllers/userController"); // ✅ Make sure this exists
+
+// Profile routes
+router
+	.route("/profile")
+	.get(protect, getUserProfile)
+	.put(protect, updateUserProfile);
+
+module.exports = router;

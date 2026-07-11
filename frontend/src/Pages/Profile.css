@@ -1,0 +1,81 @@
+/* Profile.css */
+.profile-page {
+  padding: 60px 0;
+  min-height: 70vh;
+}
+
+.profile-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.profile-card {
+  background-color: var(--white);
+  border-radius: 12px;
+  box-shadow: var(--shadow-hover);
+  padding: 40px;
+}
+
+.profile-card h2 {
+  font-size: 1.6rem;
+  margin-bottom: 25px;
+  color: var(--text-dark);
+}
+
+.profile-error {
+  background-color: #fee;
+  border: 1px solid #fcc;
+  color: #c33;
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+}
+
+.profile-form .form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.profile-form .form-group {
+  margin-bottom: 20px;
+}
+
+.profile-form .form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+  color: var(--text-dark);
+}
+
+.profile-form .form-group input {
+  width: 100%;
+  padding: 12px 15px;
+  border: 2px solid var(--border-color);
+  border-radius: 6px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.profile-form .form-group input:focus {
+  outline: none;
+  border-color: var(--primary-green);
+  box-shadow: 0 0 0 3px rgba(90, 125, 95, 0.1);
+}
+
+.profile-submit {
+  width: 100%;
+  padding: 15px;
+  font-size: 1.05rem;
+}
+
+@media (max-width: 768px) {
+  .profile-form .form-row {
+    grid-template-columns: 1fr;
+  }
+  
+  .profile-card {
+    padding: 25px 20px;
+  }
+}
